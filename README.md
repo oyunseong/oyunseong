@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm YUNSEONG O
+# 👋 Hi there, I'm YUNSEONG OH
 ---
 <a href="https://github.com/oyunseong" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=Github&logoColor=FFFFFF"/></a> <a href="https://velog.io/@oyunseong" target="_blank"><img src="https://img.shields.io/badge/Velog-20C997?style=flat&logo=velog&logoColor=FFFFFF"/></a>
 
